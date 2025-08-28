@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>VIOLET | 2021 Lookbook</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">
+      <img src="aavariq-threads-blk.png" width="40" height="40" />
+    </div>
+    
+    <nav>
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/shop">Shop</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/blog">Blog</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="auth-links">
+      <a href="/signup">Register</a> / <a href="/signin">Login</a>
+    </div>
+  </header>
+
+
+  <main class="product-page">
+    <div class="product-container">
+      
+      <!-- Left: Product Image -->
+      <div class="product-image">
+        <img src="BACK.JPEG"/>
+      </div>
+
+      <div class="product-image">
+        <img src="ch.JPEG"/>
+      </div>
+  
+      <!-- Right: Product Info -->
+      <div class="product-details">
+        <p class="product-brand" style="color: black;">AAVARIQ THREADS CLOTHING </p>
+        <p class="product-category" style="color: black;">HOODIE</p>
+        <h1 class="product-title"   style="color: black;">  HEAVEN SENT </h1>
+        <p class="product-price" style="color: black;" >$105.00</p>
+        <p class="installments">100% cotton fleece , long sleeves , true to size , slightly cropped , <strong>400 gsm</strong></p>
+  
+        <div class="product-style">
+         
+        </div>
+  
+        <div class="product-color">
+    
+          <!-- Add swatches or thumbnails if you want -->
+        
+  
+        <div class="product-size">
+          <p><strong>SIZE:</strong></p>
+          <div class="size-options">
+            <button>S</button>
+            <button>M</button>
+            <button>L</button>
+            
+          </div>
+        </div>
+  
+        <div class="quantity-selector">
+          <p><strong>QUANTITY:</strong></p>
+          <div class="qty-buttons">
+            <button>-</button>
+            <input type="text" value="1" readonly />
+            <button>+</button>
+          </div>
+        </div>
+  
+        <button class="add-to-cart">Add to Cart</button>
+      </div>
+  
+    </div>
+  </main>
+
+
+  <div class="translucent-box" style="color:rgb(0, 0, 0);  padding-top: 6cm;">To give us AAVARIQ THREADS  a better understanding please provide the correct information when placing your order . We want to give you the best experience possible therefore we need correct information that identifies you , all highly scam orders will be canceled . PLEASE PROVIDE THE CORRECT SHIPPING INFORMATION FOR YOUR ORDER THERE IS NO RETURNS!!! , we collect name , email address , shipping and billing address and payment information. We implement appropriate technical and organisational security measures to protect your personal information . IF OUR SITE CONTAIN LINKS TO OTHER WEBSITES WE ARE NOT RESPONSIBLE FOR THEIR PRIVACY . The latest version of clothing products will always be posted on the website
+    If you have questions contact us @aavariqthreads@gmail.com </div>
+
+  
+ 
+  
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const minusBtn = document.querySelector('.qty-buttons button:first-child');
+      const plusBtn = document.querySelector('.qty-buttons button:last-child');
+      const qtyInput = document.querySelector('.qty-buttons input');
+  
+      minusBtn.addEventListener('click', () => {
+        let current = parseInt(qtyInput.value);
+        if (current > 1) {
+          qtyInput.value = current - 1;
+        }
+      });
+  
+      plusBtn.addEventListener('click', () => {
+        let current = parseInt(qtyInput.value);
+        qtyInput.value = current + 1;
+      });
+    });
+  </script>
+  
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const sizeButtons = document.querySelectorAll('.size-options button');
+  
+      sizeButtons.forEach(button => {
+        button.addEventListener('click', () => {
+          sizeButtons.forEach(btn => btn.classList.remove('selected'));
+          button.classList.add('selected');
+        });
+      });
+    });
+  </script>
+  
+  <style>
+    .size-options button.selected {
+      background-color: #000;
+      color: #fff;
+    }
+  </style>
+  
+
+  <script>
+    document.querySelector('.add-to-cart').addEventListener('click', () => {
+      const selectedSize = document.querySelector('.size-options button.selected');
+      const qty = document.querySelector('.qty-buttons input').value;
+  
+      if (!selectedSize) {
+        alert('Please select a size.');
+        return;
+      }
+  
+      alert(`Added ${qty} x ${selectedSize.innerText} to cart.`);
+    });
+  </script>
+  
+
+ 
