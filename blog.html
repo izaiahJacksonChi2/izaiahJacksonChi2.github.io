@@ -43,7 +43,17 @@ body {
 .image-row img:hover {
   transform: scale(1.03);
 }
+.image-row video {
+  width: 375px;
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
 
+.image-row video:hover {
+  transform: scale(1.03);
+}
 
  </style>
 
@@ -70,11 +80,14 @@ body {
   
   
   <div class="image-row">
-    <img src="IMG_6088.JPG" alt="Look 1" />
-    <img src="new.jpg" alt="Look 2" />
+<img src="ziphoodie.jpg"/>
+  <video autoplay muted playsinline loop >
+  
+    <source src="models.mp4" type="video/mp4">
+  </video>
+  <img src="hoodie.jpg"/>
   </div>
 
-  <p style="text-align: center; font-family: Graphik; font-size: 30px;" > When washing DO NOT PUT IN DRYER AFTER , hang to dry .</p>
 
   
 
